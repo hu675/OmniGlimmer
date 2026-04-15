@@ -1,0 +1,821 @@
+{
+  "categories": [
+    {
+      "id": "navigation",
+      "name": "综合聚合导航站",
+      "description": "一站式工具导航入口"
+    },
+    {
+      "id": "ai-video",
+      "name": "AI生成视频/动画",
+      "description": "文生视频、图生视频、AI剪辑"
+    },
+    {
+      "id": "ai-coding",
+      "name": "AI编程/开发",
+      "description": "AI编程助手、代码生成"
+    },
+    {
+      "id": "media-ops",
+      "name": "自媒体运营",
+      "description": "多平台管理、数据分析、热点追踪"
+    },
+    {
+      "id": "design",
+      "name": "设计/图片/素材",
+      "description": "在线设计、免费素材、图标字体"
+    },
+    {
+      "id": "audio",
+      "name": "音频/音乐/音效",
+      "description": "免费音乐、AI配音、音效素材"
+    },
+    {
+      "id": "office",
+      "name": "办公/效率工具",
+      "description": "PDF处理、格式转换、在线协作"
+    },
+    {
+      "id": "learning",
+      "name": "学习/教育/资源",
+      "description": "在线课程、技术学习、资源站"
+    },
+    {
+      "id": "ai-other",
+      "name": "AI其他工具",
+      "description": "AI绘画、AI写作、AI大模型"
+    }
+  ],
+  "tools": [
+    {
+      "category": "navigation",
+      "name": "开发者导航",
+      "description": "5000+开发工具聚合，程序员必备导航站",
+      "url": "https://codernav.blog.csdn.net/",
+      "tags": ["免费", "开发"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "navigation",
+      "name": "牛猫新媒体导航",
+      "description": "新媒体运营工具聚合导航",
+      "url": "http://www.utmedia.cn/",
+      "tags": ["免费", "新媒体"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "navigation",
+      "name": "葫芦AI导航",
+      "description": "AI工具聚合导航，一站式AI工具入口",
+      "url": "https://huuluu.com/",
+      "tags": ["免费", "AI"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "navigation",
+      "name": "工具猫",
+      "description": "在线工具大全，涵盖开发、设计、办公等",
+      "url": "https://toolmao.com/",
+      "tags": ["免费"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "navigation",
+      "name": "小众软件",
+      "description": "分享优质小众软件和工具",
+      "url": "https://www.appinn.com/",
+      "tags": ["免费"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "navigation",
+      "name": "掘金导航",
+      "description": "前端开发者导航，技术资源聚合",
+      "url": "https://nav.juejin.cn/",
+      "tags": ["免费", "开发"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "navigation",
+      "name": "虫部落",
+      "description": "学术搜索和资源导航",
+      "url": "https://www.chongbuluo.com/",
+      "tags": ["免费"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "navigation",
+      "name": "创造狮",
+      "description": "设计师导航，设计资源聚合",
+      "url": "https://www.chuangzaoshi.com/",
+      "tags": ["免费", "设计"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "navigation",
+      "name": "AI工具集",
+      "description": "2026最新AI工具聚合导航",
+      "url": "https://www.ai-toolbox.cn/",
+      "tags": ["免费", "AI"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "navigation",
+      "name": "掘金AI工具",
+      "description": "掘金社区AI工具导航",
+      "url": "https://ai.juejin.cn/",
+      "tags": ["免费", "AI"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-video",
+      "name": "Runway Gen-3",
+      "description": "顶级AI视频生成工具，文生视频、图生视频",
+      "url": "https://app.runwayml.com/ai-tools/",
+      "tags": ["付费", "AI视频"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-video",
+      "name": "Pika Labs",
+      "description": "AI视频生成，支持3D动画和特效",
+      "url": "https://pika.art/home",
+      "tags": ["付费", "AI视频"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-video",
+      "name": "可灵AI",
+      "description": "快手出品，国内领先的AI视频生成工具",
+      "url": "https://kling.kuaishou.com/",
+      "tags": ["免费", "AI视频"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-video",
+      "name": "即梦AI",
+      "description": "剪映出品，文生视频、图生视频一键生成",
+      "url": "https://jimeng.jianying.com/ai-tool/video/generate",
+      "tags": ["免费", "AI视频"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-video",
+      "name": "Dream Machine",
+      "description": "Luma AI出品，高质量视频生成",
+      "url": "https://lumalabs.ai/dream-machine",
+      "tags": ["付费", "AI视频"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-video",
+      "name": "HeyGen",
+      "description": "数字人视频生成，支持多语言配音",
+      "url": "https://www.heygen.com/",
+      "tags": ["付费", "数字人"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-video",
+      "name": "清影",
+      "description": "智谱AI出品，国产AI视频生成工具",
+      "url": "https://chatglm.paluai.com/",
+      "tags": ["免费", "AI视频"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-video",
+      "name": "智影",
+      "description": "腾讯出品，数字人视频生成和剪辑",
+      "url": "https://zenvideo.qq.com/",
+      "tags": ["免费", "剪辑"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-video",
+      "name": "剪映专业版",
+      "description": "字节跳动出品，专业视频剪辑工具",
+      "url": "https://www.capcut.cn/",
+      "tags": ["免费", "剪辑"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-video",
+      "name": "星火绘境",
+      "description": "讯飞出品，AI视频生成和编辑",
+      "url": "https://typemovie.art/",
+      "tags": ["免费", "AI视频"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-coding",
+      "name": "豆包MarsCode",
+      "description": "字节跳动出品，AI编程助手",
+      "url": "https://www.marscode.cn/",
+      "tags": ["免费", "AI编程"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-coding",
+      "name": "通义灵码",
+      "description": "阿里云出品，智能编码助手",
+      "url": "https://lingma.aliyun.com/lingma/",
+      "tags": ["免费", "AI编程"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-coding",
+      "name": "GitHub Copilot",
+      "description": "GitHub官方AI编程助手",
+      "url": "https://github.com/features/copilot",
+      "tags": ["付费", "AI编程"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-coding",
+      "name": "CodeGeeX",
+      "description": "清华出品，免费AI编程助手",
+      "url": "https://codegeex.cn/",
+      "tags": ["免费", "AI编程"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-coding",
+      "name": "Cursor",
+      "description": "AI驱动的代码编辑器",
+      "url": "https://www.cursor.com/",
+      "tags": ["付费", "AI编程"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-coding",
+      "name": "WindSurf",
+      "description": "AI编程工具，智能代码生成",
+      "url": "https://windsurf.com/editor",
+      "tags": ["付费", "AI编程"],
+      "difficulty": "advanced"
+    },
+    {
+      "category": "ai-coding",
+      "name": "Bolt.new",
+      "description": "在线AI全栈开发工具",
+      "url": "https://bolt.new/",
+      "tags": ["免费", "AI编程"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-coding",
+      "name": "DeepSeek Coder",
+      "description": "DeepSeek出品，开源AI编程模型",
+      "url": "https://coder.deepseek.com/",
+      "tags": ["开源", "AI编程"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-coding",
+      "name": "文心快码",
+      "description": "百度出品，AI编程助手Comate",
+      "url": "https://comate.baidu.com/",
+      "tags": ["免费", "AI编程"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-coding",
+      "name": "飞书多维表格",
+      "description": "飞书出品，在线协作表格工具",
+      "url": "https://www.feishu.cn/",
+      "tags": ["免费", "协作"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "media-ops",
+      "name": "蚁小二",
+      "description": "多平台内容一键发布，自媒体管理工具",
+      "url": "https://www.yixiaoer.com/",
+      "tags": ["付费", "多平台"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "media-ops",
+      "name": "新榜编辑器",
+      "description": "新媒体图文排版编辑器",
+      "url": "https://edit.newrank.cn/",
+      "tags": ["免费", "排版"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "media-ops",
+      "name": "微小宝",
+      "description": "微信公众号管理和数据分析工具",
+      "url": "https://www.wxb.com/",
+      "tags": ["付费", "数据分析"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "media-ops",
+      "name": "即时热榜",
+      "description": "全网热点聚合，实时热榜追踪",
+      "url": "https://www.jishirebang.com/",
+      "tags": ["免费", "热点"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "media-ops",
+      "name": "新榜",
+      "description": "新媒体数据分析和内容营销平台",
+      "url": "https://www.newrank.cn/",
+      "tags": ["付费", "数据分析"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "media-ops",
+      "name": "蝉妈妈",
+      "description": "抖音电商数据分析和选品工具",
+      "url": "https://www.chanmama.com/",
+      "tags": ["付费", "电商"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "media-ops",
+      "name": "灰豚数据",
+      "description": "短视频数据分析和运营工具",
+      "url": "https://www.huitun.com/",
+      "tags": ["付费", "数据分析"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "media-ops",
+      "name": "百度指数",
+      "description": "百度搜索热度和趋势分析",
+      "url": "https://index.baidu.com/",
+      "tags": ["免费", "趋势"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "media-ops",
+      "name": "今日热榜",
+      "description": "全网热点聚合，一站式热榜",
+      "url": "https://tophub.today/",
+      "tags": ["免费", "热点"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "media-ops",
+      "name": "秀米",
+      "description": "微信公众号图文排版编辑器",
+      "url": "https://xiumi.us",
+      "tags": ["免费", "排版"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "media-ops",
+      "name": "135编辑器",
+      "description": "新媒体图文排版工具，模板丰富",
+      "url": "https://www.135editor.com/",
+      "tags": ["免费", "排版"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "media-ops",
+      "name": "i排版",
+      "description": "简洁易用的图文排版工具",
+      "url": "https://www.ipaiban.com/",
+      "tags": ["免费", "排版"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "media-ops",
+      "name": "壹伴",
+      "description": "微信公众号运营助手",
+      "url": "https://yiban.io/",
+      "tags": ["免费", "运营"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "media-ops",
+      "name": "新媒体管家",
+      "description": "多平台新媒体运营工具",
+      "url": "https://xmt.cn/index",
+      "tags": ["免费", "运营"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-other",
+      "name": "秘塔写作猫",
+      "description": "AI写作润色和文案生成工具",
+      "url": "https://xiezuocat.com/",
+      "tags": ["免费", "AI写作"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "文心一言",
+      "description": "百度出品，AI对话和写作助手",
+      "url": "https://yiyan.baidu.com/",
+      "tags": ["免费", "AI对话"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "讯飞星火",
+      "description": "科大讯飞出品，AI对话和写作",
+      "url": "https://xinghuo.xfyun.cn/",
+      "tags": ["免费", "AI对话"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "通义千问",
+      "description": "阿里云出品，AI大模型对话",
+      "url": "https://tongyi.aliyun.com/",
+      "tags": ["免费", "AI对话"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "Kimi",
+      "description": "月之暗面出品，长文本AI助手",
+      "url": "https://kimi.moonshot.cn/",
+      "tags": ["免费", "AI对话"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "豆包",
+      "description": "字节跳动出品，AI对话助手",
+      "url": "https://www.doubao.com/",
+      "tags": ["免费", "AI对话"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "DeepSeek R1",
+      "description": "DeepSeek最新推理模型",
+      "url": "https://r1.deepseek.com/",
+      "tags": ["免费", "AI对话"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "智谱清言GLM-5",
+      "description": "智谱AI最新大模型",
+      "url": "https://chatglm.cn/",
+      "tags": ["免费", "AI对话"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "天工AI",
+      "description": "昆仑万维出品，AI搜索和对话",
+      "url": "https://www.tiangong.cn/",
+      "tags": ["免费", "AI搜索"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-other",
+      "name": "句子控",
+      "description": "文案句子素材库",
+      "url": "https://www.juzikong.com/",
+      "tags": ["免费", "文案"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "design",
+      "name": "Pexels",
+      "description": "免费高清图片素材库，可商用",
+      "url": "https://www.pexels.com/",
+      "tags": ["免费", "图片"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "design",
+      "name": "Pixabay",
+      "description": "免费图片、视频、音乐素材",
+      "url": "https://pixabay.com/",
+      "tags": ["免费", "素材"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "design",
+      "name": "Unsplash",
+      "description": "高质量免费摄影图片",
+      "url": "https://unsplash.com/",
+      "tags": ["免费", "图片"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "design",
+      "name": "Canva可画",
+      "description": "在线设计工具，模板丰富",
+      "url": "https://www.canva.cn/",
+      "tags": ["免费", "设计"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "design",
+      "name": "稿定设计",
+      "description": "国内在线设计平台，海量模板",
+      "url": "https://www.gaoding.com/",
+      "tags": ["免费", "设计"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "design",
+      "name": "创客贴",
+      "description": "简单易用的在线设计工具",
+      "url": "https://www.chuangkit.com/",
+      "tags": ["免费", "设计"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "design",
+      "name": "Figma",
+      "description": "专业UI设计和协作工具",
+      "url": "https://www.figma.com/",
+      "tags": ["免费", "UI设计"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "design",
+      "name": "即时设计",
+      "description": "国产专业UI设计工具",
+      "url": "https://js.design/",
+      "tags": ["免费", "UI设计"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "design",
+      "name": "Iconfont",
+      "description": "阿里巴巴矢量图标库",
+      "url": "https://www.iconfont.cn/",
+      "tags": ["免费", "图标"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "design",
+      "name": "Remix Icon",
+      "description": "开源图标库，简洁美观",
+      "url": "https://remixicon.com/",
+      "tags": ["开源", "图标"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "ai-other",
+      "name": "Midjourney",
+      "description": "顶级AI绘画工具，艺术创作首选",
+      "url": "https://www.midjourney.com/",
+      "tags": ["付费", "AI绘画"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "Stable Diffusion",
+      "description": "开源AI绘画模型，可本地部署",
+      "url": "https://stablediffusionwebui.com/",
+      "tags": ["开源", "AI绘画"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "文心一格",
+      "description": "百度出品，AI绘画和图片生成",
+      "url": "https://yige.baidu.com/",
+      "tags": ["免费", "AI绘画"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "通义万相",
+      "description": "阿里云出品，AI图片生成",
+      "url": "https://wanxiang.aliyun.com/",
+      "tags": ["免费", "AI绘画"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "ai-other",
+      "name": "即梦AI绘画",
+      "description": "剪映出品，AI绘画和图片生成",
+      "url": "https://jimeng.jianying.com/ai",
+      "tags": ["免费", "AI绘画"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "audio",
+      "name": "爱给网",
+      "description": "免费音效、配乐、视频素材",
+      "url": "https://www.aigei.com/",
+      "tags": ["免费", "音效"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "audio",
+      "name": "Mixkit",
+      "description": "免费视频、音乐、音效素材",
+      "url": "https://mixkit.co/",
+      "tags": ["免费", "音乐"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "audio",
+      "name": "飞声无版权音乐",
+      "description": "免费商用背景音乐库",
+      "url": "https://www.feishengmusic.com/",
+      "tags": ["免费", "音乐"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "audio",
+      "name": "海螺AI",
+      "description": "MiniMax出品，AI语音生成",
+      "url": "https://hailuoai.com/",
+      "tags": ["免费", "AI语音"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "audio",
+      "name": "讯飞听见",
+      "description": "科大讯飞语音转文字工具",
+      "url": "https://www.iflyrec.com/",
+      "tags": ["付费", "语音识别"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "office",
+      "name": "SmallPDF",
+      "description": "在线PDF处理工具，功能全面",
+      "url": "https://smallpdf.com/",
+      "tags": ["免费", "PDF"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "office",
+      "name": "iLovePDF",
+      "description": "免费PDF编辑和转换工具",
+      "url": "https://www.ilovepdf.com/",
+      "tags": ["免费", "PDF"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "office",
+      "name": "幕布",
+      "description": "思维导图和大纲笔记工具",
+      "url": "https://mubu.com/",
+      "tags": ["免费", "思维导图"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "office",
+      "name": "ProcessOn",
+      "description": "在线流程图和思维导图工具",
+      "url": "https://www.processon.com/",
+      "tags": ["免费", "流程图"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "office",
+      "name": "腾讯文档",
+      "description": "在线文档协作工具",
+      "url": "https://docs.qq.com/",
+      "tags": ["免费", "协作"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "office",
+      "name": "石墨文档",
+      "description": "轻量级在线协作文档",
+      "url": "https://shimo.im/",
+      "tags": ["免费", "协作"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "office",
+      "name": "金山文档",
+      "description": "WPS在线文档协作",
+      "url": "https://www.kdocs.cn/",
+      "tags": ["免费", "协作"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "office",
+      "name": "Notion AI",
+      "description": "全能笔记和知识管理工具",
+      "url": "https://www.notion.so/ai",
+      "tags": ["付费", "笔记"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "office",
+      "name": "boardmix AI",
+      "description": "AI驱动的在线白板协作",
+      "url": "https://boardmix.cn/ai",
+      "tags": ["免费", "白板"],
+      "difficulty": "beginner"
+    },
+    {
+      "category": "learning",
+      "name": "中国大学MOOC",
+      "description": "国内顶尖大学在线课程",
+      "url": "https://www.icourse163.org/",
+      "tags": ["免费", "课程"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "learning",
+      "name": "B站学习区",
+      "description": "B站学习频道，免费优质课程",
+      "url": "https://www.bilibili.com/",
+      "tags": ["免费", "课程"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "learning",
+      "name": "慕课网",
+      "description": "IT技能学习平台",
+      "url": "https://www.imooc.com/",
+      "tags": ["付费", "IT"],
+      "difficulty": "beginner",
+      "isHot": true
+    },
+    {
+      "category": "learning",
+      "name": "极客时间",
+      "description": "技术人的终身学习平台",
+      "url": "https://time.geekbang.org/",
+      "tags": ["付费", "技术"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "learning",
+      "name": "LeetCode",
+      "description": "算法刷题和编程学习",
+      "url": "https://leetcode.cn/",
+      "tags": ["免费", "算法"],
+      "difficulty": "advanced",
+      "isHot": true
+    },
+    {
+      "category": "learning",
+      "name": "GitHub",
+      "description": "全球最大开源代码托管平台",
+      "url": "https://github.com/",
+      "tags": ["免费", "开源"],
+      "difficulty": "advanced",
+      "isHot": true
+    }
+  ]
+}
